@@ -1,5 +1,5 @@
 ### Proper Credits
-- Empty
+- Rein (ReinIsNOTaDev): Item Update System, GitHub Workflows (Nightly Releases and Datapack Testing), various bugfixes, optimizations, and more
 #### Assets
 - Empty
 #### Builds and Structures
