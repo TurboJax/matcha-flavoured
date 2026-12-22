@@ -27,3 +27,7 @@ bin/
 
 ### Minecraft Modding ###
 references/
+
+### Script Caches ###
+scripts/__pycache__
+scripts/.cache
