@@ -2,13 +2,12 @@
 	"type": "minecraft:block",
 	"pools": [
 		{
-			"bonus_rolls": 0,
 			"condition": {
 				"type": "minecraft:all_of",
 				"terms": [
 					{
-						"blocks": "minecraft:tall_grass",
 						"type": "minecraft:match_block",
+						"blocks": "minecraft:tall_grass",
 						"state": {
 							"half": "lower"
 						}
@@ -33,16 +32,10 @@
 					"children": [
 						{
 							"type": "minecraft:item",
-							"condition": {
-								"type": "minecraft:match_tool",
-								"predicate": {
-									"items": "minecraft:shears"
-								}
-							},
+							"condition": "minecraft:tool/can_shear",
 							"modifier": {
-								"add": false,
-								"count": 2,
-								"type": "minecraft:set_count"
+								"type": "minecraft:set_count",
+								"count": 2
 							},
 							"name": "minecraft:short_grass"
 						},
@@ -55,37 +48,22 @@
 										"type": "minecraft:survives_explosion"
 									},
 									{
-										"chance": 0.125,
-										"type": "minecraft:random_chance"
+										"type": "minecraft:random_chance",
+										"chance": 0.125
 									},
-									{
-										"type": "minecraft:match_tool",
-										"predicate": {
-											"items": "#minecraft:hoes"
-										}
-									}
+									"matcha:tool/is_hoe"
 								]
 							},
 							"name": "minecraft:wheat_seeds"
 						},
 						{
-							"type": "minecraft:alternatives",
-							"children": [
-								{
-									"type": "minecraft:item",
-									"name": "minecraft:short_grass",
-									"modifier": {
-										"type": "minecraft:set_count",
-										"count": 2
-									},
-									"condition": {
-										"type": "minecraft:match_tool",
-										"predicate": {
-											"items": "#minecraft:hoes"
-										}
-									}
-								}
-							]
+							"type": "minecraft:item",
+							"name": "minecraft:short_grass",
+							"modifier": {
+								"type": "minecraft:set_count",
+								"count": 2
+							},
+							"condition": "matcha:tool/is_hoe"
 						}
 					]
 				}
@@ -93,13 +71,12 @@
 			"rolls": 1
 		},
 		{
-			"bonus_rolls": 0,
 			"condition": {
 				"type": "minecraft:all_of",
 				"terms": [
 					{
-						"blocks": "minecraft:tall_grass",
 						"type": "minecraft:match_block",
+						"blocks": "minecraft:tall_grass",
 						"state": {
 							"half": "upper"
 						}
@@ -124,16 +101,10 @@
 					"children": [
 						{
 							"type": "minecraft:item",
-							"condition": {
-								"type": "minecraft:match_tool",
-								"predicate": {
-									"items": "minecraft:shears"
-								}
-							},
+							"condition": "minecraft:tool/can_shear",
 							"modifier": {
-								"add": false,
-								"count": 2,
-								"type": "minecraft:set_count"
+								"type": "minecraft:set_count",
+								"count": 2
 							},
 							"name": "minecraft:short_grass"
 						},
@@ -146,37 +117,22 @@
 										"type": "minecraft:survives_explosion"
 									},
 									{
-										"chance": 0.125,
-										"type": "minecraft:random_chance"
+										"type": "minecraft:random_chance",
+										"chance": 0.125
 									},
-									{
-										"type": "minecraft:match_tool",
-										"predicate": {
-											"items": "#minecraft:hoes"
-										}
-									}
+									"matcha:tool/is_hoe"
 								]
 							},
 							"name": "minecraft:wheat_seeds"
 						},
 						{
-							"type": "minecraft:alternatives",
-							"children": [
-								{
-									"type": "minecraft:item",
-									"name": "minecraft:short_grass",
-									"modifier": {
-										"type": "minecraft:set_count",
-										"count": 2
-									},
-									"condition": {
-										"type": "minecraft:match_tool",
-										"predicate": {
-											"items": "#minecraft:hoes"
-										}
-									}
-								}
-							]
+							"type": "minecraft:item",
+							"name": "minecraft:short_grass",
+							"modifier": {
+								"type": "minecraft:set_count",
+								"count": 2
+							},
+							"condition": "matcha:tool/is_hoe"
 						}
 					]
 				}

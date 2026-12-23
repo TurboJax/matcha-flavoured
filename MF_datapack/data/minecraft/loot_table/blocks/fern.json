@@ -2,29 +2,14 @@
 	"type": "minecraft:block",
 	"pools": [
 		{
-			"bonus_rolls": 0,
 			"entries": [
 				{
 					"type": "minecraft:alternatives",
 					"children": [
+						"minecraft:tool/can_shear",
 						{
 							"type": "minecraft:item",
-							"condition": {
-								"type": "minecraft:match_tool",
-								"predicate": {
-									"items": "minecraft:shears"
-								}
-							},
-							"name": "minecraft:fern"
-						},
-						{
-							"type": "minecraft:item",
-							"condition": {
-								"type": "minecraft:match_tool",
-								"predicate": {
-									"items": "#minecraft:hoes"
-								}
-							},
+							"condition": "matcha:tool/is_hoe",
 							"name": "minecraft:fern"
 						}
 					]

@@ -1,0 +1,6 @@
+{
+    "type": "match_tool",
+    "predicate": {
+        "items": "#minecraft:hoes"
+    }
+}

@@ -9,26 +9,11 @@
 					"children": [
 						{
 							"type": "minecraft:item",
-							"condition": {
-								"type": "minecraft:match_tool",
-								"predicate": {
-									"predicates": {
-										"minecraft:enchantments": [
-											{
-												"enchantments": "minecraft:silk_touch",
-												"levels": {
-													"min": 1
-												}
-											}
-										]
-									}
-								}
-							},
+							"condition": "minecraft:tool/can_silk_touch",
 							"name": "minecraft:calibrated_sculk_sensor"
 						},
 						{
 							"type": "minecraft:item",
-							"modifier": [],
 							"name": "minecraft:echo_shard"
 						}
 					]

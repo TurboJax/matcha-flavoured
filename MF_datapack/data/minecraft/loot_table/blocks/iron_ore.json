@@ -11,18 +11,7 @@
 						{
 							"type": "minecraft:item",
 							"name": "minecraft:iron_ore",
-							"condition": {
-								"type": "minecraft:match_tool",
-								"predicate": {
-									"predicates": {
-										"minecraft:enchantments": [
-											{
-												"enchantments": "minecraft:silk_touch"
-											}
-										]
-									}
-								}
-							}
+							"condition": "minecraft:tool/can_silk_touch"
 						},
 						{
 							"type": "minecraft:item",

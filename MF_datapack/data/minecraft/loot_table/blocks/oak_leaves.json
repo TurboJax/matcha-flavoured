@@ -2,7 +2,6 @@
 	"type": "minecraft:block",
 	"pools": [
 		{
-			"bonus_rolls": 0,
 			"entries": [
 				{
 					"type": "minecraft:alternatives",
@@ -12,27 +11,8 @@
 							"condition": {
 								"type": "minecraft:any_of",
 								"terms": [
-									{
-										"type": "minecraft:match_tool",
-										"predicate": {
-											"items": "minecraft:shears"
-										}
-									},
-									{
-										"type": "minecraft:match_tool",
-										"predicate": {
-											"predicates": {
-												"minecraft:enchantments": [
-													{
-														"enchantments": "minecraft:silk_touch",
-														"levels": {
-															"min": 1
-														}
-													}
-												]
-											}
-										}
-									}
+									"minecraft:tool/can_shear",
+									"minecraft:tool/can_silk_touch"
 								]
 							},
 							"name": "minecraft:oak_leaves"
@@ -43,34 +23,14 @@
 			"rolls": 1
 		},
 		{
-			"bonus_rolls": 0,
 			"modifier": [],
 			"condition": {
 				"type": "minecraft:inverted",
 				"term": {
 					"type": "minecraft:any_of",
 					"terms": [
-						{
-							"type": "minecraft:match_tool",
-							"predicate": {
-								"items": "minecraft:shears"
-							}
-						},
-						{
-							"type": "minecraft:match_tool",
-							"predicate": {
-								"predicates": {
-									"minecraft:enchantments": [
-										{
-											"enchantments": "minecraft:silk_touch",
-											"levels": {
-												"min": 1
-											}
-										}
-									]
-								}
-							}
-						}
+						"minecraft:tool/can_shear",
+						"minecraft:tool/can_silk_touch"
 					]
 				}
 			},
@@ -95,34 +55,14 @@
 			"rolls": 1
 		},
 		{
-			"bonus_rolls": 0,
 			"modifier": [],
 			"condition": {
 				"type": "minecraft:inverted",
 				"term": {
 					"type": "minecraft:any_of",
 					"terms": [
-						{
-							"type": "minecraft:match_tool",
-							"predicate": {
-								"items": "minecraft:shears"
-							}
-						},
-						{
-							"type": "minecraft:match_tool",
-							"predicate": {
-								"predicates": {
-									"minecraft:enchantments": [
-										{
-											"enchantments": "minecraft:silk_touch",
-											"levels": {
-												"min": 1
-											}
-										}
-									]
-								}
-							}
-						}
+						"minecraft:tool/can_shear",
+						"minecraft:tool/can_silk_touch"
 					]
 				}
 			},

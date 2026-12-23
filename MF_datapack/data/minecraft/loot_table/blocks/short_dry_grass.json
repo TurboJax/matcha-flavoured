@@ -1,48 +1,23 @@
 {
-		"type": "minecraft:block",
-		"pools": [
-			{
-				"bonus_rolls": 0,
-				"condition": {
-			"type": "minecraft:any_of",
-			"terms": [
-			{
-				"type": "minecraft:match_tool",
-				"predicate": {
-				"items": "#minecraft:hoes"
-				}
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"condition": {
+				"type": "minecraft:any_of",
+				"terms": [
+					"matcha:tool/is_hoe",
+					"minecraft:tool/can_shear",
+					"minecraft:tool/can_silk_touch"
+				]
 			},
-			{
-				"type": "minecraft:match_tool",
-				"predicate": {
-				"items": "minecraft:shears"
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:short_dry_grass"
 				}
-			},
-			{
-				"type": "minecraft:match_tool",
-				"predicate": {
-				"predicates": {
-					"minecraft:enchantments": [
-					{
-						"enchantments": "minecraft:silk_touch",
-						"levels": {
-						"min": 1
-						}
-					}
-					]
-				}
-				}
-			}
-			]
-		},
-				"entries": [
-					{
-						"type": "minecraft:item",
-						"name": "minecraft:short_dry_grass"
-					}
-				],
-				"rolls": 1
-			}
-		],
-		"random_sequence": "minecraft:blocks/short_dry_grass"
-	}
+			],
+			"rolls": 1
+		}
+	],
+	"random_sequence": "minecraft:blocks/short_dry_grass"
+}

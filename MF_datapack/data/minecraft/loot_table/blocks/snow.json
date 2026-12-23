@@ -225,21 +225,7 @@
 							],
 							"condition": {
 								"type": "minecraft:inverted",
-								"term": {
-									"type": "minecraft:match_tool",
-									"predicate": {
-										"predicates": {
-											"minecraft:enchantments": [
-												{
-													"enchantments": "minecraft:silk_touch",
-													"levels": {
-														"min": 1
-													}
-												}
-											]
-										}
-									}
-								}
+								"term": "minecraft:tool/can_silk_touch"
 							}
 						},
 						{
