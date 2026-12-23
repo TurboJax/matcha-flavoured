@@ -1,90 +1,90 @@
 {
-  "type": "minecraft:block",
-  "pools": [
-    {
-      "bonus_rolls": 0,
-      "entries": [
-        {
-          "type": "minecraft:alternatives",
-          "children": [
-            {
-              "type": "minecraft:item",
-              "condition": {
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"bonus_rolls": 0,
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"condition": {
 				"type": "minecraft:match_tool",
 				"predicate": {
-				  "predicates": {
+					"predicates": {
 					"minecraft:enchantments": [
-					  {
+						{
 						"enchantments": "minecraft:silk_touch",
 						"levels": {
-						  "min": 1
+							"min": 1
 						}
-					  }
+						}
 					]
-				  }
+					}
 				}
-			  },
-              "name": "minecraft:gravel"
-            }
-          ]
-        }
-      ],
-      "rolls": 1
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:dirt",
-          "condition": {
+				},
+							"name": "minecraft:gravel"
+						}
+					]
+				}
+			],
+			"rolls": 1
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:dirt",
+					"condition": {
 			"type": "minecraft:inverted",
 			"term": {
-			  "type": "minecraft:match_tool",
-			  "predicate": {
+				"type": "minecraft:match_tool",
+				"predicate": {
 				"predicates": {
-				  "minecraft:enchantments": [
+					"minecraft:enchantments": [
 					{
-					  "enchantments": "minecraft:silk_touch",
-					  "levels": {
+						"enchantments": "minecraft:silk_touch",
+						"levels": {
 						"min": 1
-					  }
+						}
 					}
-				  ]
+					]
 				}
-			  }
+				}
 			}
-		  }
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:flint",
-          "condition": {
+			}
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:flint",
+					"condition": {
 			"type": "minecraft:inverted",
 			"term": {
-			  "type": "minecraft:match_tool",
-			  "predicate": {
+				"type": "minecraft:match_tool",
+				"predicate": {
 				"predicates": {
-				  "minecraft:enchantments": [
+					"minecraft:enchantments": [
 					{
-					  "enchantments": "minecraft:silk_touch",
-					  "levels": {
+						"enchantments": "minecraft:silk_touch",
+						"levels": {
 						"min": 1
-					  }
+						}
 					}
-				  ]
+					]
 				}
-			  }
+				}
 			}
-		  }
-        }
-      ]
-    }
-  ],
-  "random_sequence": "minecraft:blocks/gravel"
+			}
+				}
+			]
+		}
+	],
+	"random_sequence": "minecraft:blocks/gravel"
 }
