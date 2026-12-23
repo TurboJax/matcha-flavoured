@@ -2,7 +2,6 @@
 	"type": "minecraft:block",
 	"pools": [
 		{
-			"bonus_rolls": 0,
 			"entries": [
 				{
 					"type": "minecraft:alternatives",
@@ -24,7 +23,6 @@
 			"rolls": 1
 		},
 		{
-			"bonus_rolls": 0,
 			"modifier": [],
 			"condition": {
 				"type": "minecraft:inverted",
@@ -57,7 +55,6 @@
 			"rolls": 1
 		},
 		{
-			"bonus_rolls": 0,
 			"modifier": [],
 			"condition": {
 				"type": "minecraft:inverted",

@@ -14,7 +14,6 @@
 			}
 		},
 		{
-			"bonus_rolls": 0,
 			"entries": [
 				{
 					"type": "minecraft:empty",
@@ -33,7 +32,6 @@
 			"rolls": 1
 		},
 		{
-			"bonus_rolls": 0,
 			"entries": [
 				{
 					"type": "minecraft:empty",

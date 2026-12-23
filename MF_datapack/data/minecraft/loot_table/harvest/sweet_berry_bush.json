@@ -2,7 +2,6 @@
 	"type": "minecraft:block_interact",
 	"pools": [
 		{
-			"bonus_rolls": 0,
 			"entries": [
 				{
 					"type": "minecraft:loot_table",
@@ -17,7 +16,6 @@
 			"rolls": 1
 		},
 		{
-			"bonus_rolls": 0,
 			"entries": [
 				{
 					"type": "minecraft:loot_table",

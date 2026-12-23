@@ -5,7 +5,6 @@
 	},
 	"pools": [
 		{
-			"bonus_rolls": 0,
 			"condition": {
 				"blocks": "minecraft:sweet_berry_bush",
 				"type": "minecraft:match_block",
@@ -53,7 +52,6 @@
 			"rolls": 1
 		},
 		{
-			"bonus_rolls": 0,
 			"condition": {
 				"blocks": "minecraft:sweet_berry_bush",
 				"type": "minecraft:match_block",
